@@ -38,11 +38,21 @@
 {%- endmacro %}
 
 {% macro bookcard(b, why=None, sim=None) -%}
+{% set price = book_price(b) %}
 <a class="bookcard" href="{{ url_for('book', book_ID=b.book_ID) }}" data-book="{{ b.book_ID }}">
   <img class="cover" src="{{ url_for('covers', name=b.cover_Path.split('/')[-1]) }}" alt="Cover of {{ b.title }}" loading="lazy">
   <div class="t">{{ b.title }}</div>
   <div class="a">{{ b.author }}</div>
   <div class="r">{{ rating(b) }}</div>
+
+  <div class="card-price">
+    {{ fmt(price.final) }}
+    {% if price.vip %}
+      <s>{{ fmt(price.list) }}</s>
+      <span class="badge gold">VIP</span>
+    {% endif %}
+  </div>
+
   {% if sim is not none %}<div class="sim">{{ (sim * 100)|round|int }}% cover match</div>{% endif %}
   {% if why %}<div class="why">{{ why }}</div>{% endif %}
 </a>
