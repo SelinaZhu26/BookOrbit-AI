@@ -42,6 +42,11 @@ def create_app(ctx: AppContext) -> Flask:
             s.visitor_key = fsession["visitor_key"] = secrets.token_hex(8)
         return s
 
+    def book_price(book):
+        return ctx.catalog.display_price(book, current().role)
+
+    app.jinja_env.globals["book_price"] = book_price
+
     def sid() -> str:
         if "sid" not in fsession:
             fsession["sid"] = secrets.token_hex(8)
