@@ -234,3 +234,24 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
   .reader { grid-template-columns: 1fr; } .home-cols, .checkout, .reviews-wrap { grid-template-columns: 1fr; }
   .filters { grid-template-columns: 1fr 1fr; }
 }
+
+/* Book catalog pricing */
+.bookcard .card-price {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.bookcard .card-price s {
+    font-size: 12px;
+    font-weight: 400;
+    opacity: 0.6;
+}
+
+.bookcard .card-price .badge {
+    font-size: 10px;
+}
