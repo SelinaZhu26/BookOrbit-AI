@@ -2,11 +2,21 @@
 
 **An AI-enabled multimodal smart bookstore** for CSC 322 Software Engineering at The City College of New York.
 
-Team: Zakiah Almontaser, Yixin Chen, Evan Florentino, Ibrahim Rahat, Selina Zhu
+Borbit LLC. Members: Zakiah Almontaser, Yixin Chen, Evan Florentino, Ibrahim Rahat, Selina Zhu
 
 BookOrbit AI is a local desktop bookstore application. Customers sign in with face recognition. They can browse and search the catalog, including by cover image, and get personalized recommendations. They can buy books from a prepaid wallet, write moderated reviews, chat with an AI assistant, and read public-domain books with an AI Reading Companion. Super-Users manage the catalog, the taboo word list, suspended accounts and the book classification lists.
 
----
+## Important Documents
+
+[Phase I – Software Requirements Specification](Phase%20I/Phase%201%20Design%20Report.pdf)
+
+[Phase II – Software Design Report](Phase%20II/BookOrbit_AI_Phase2_Design_Report.pdf)
+
+[Final System Report](Final%20Report/BookOrbit%20AI%20-%20Final%20System%20Report.pdf)
+
+[Requirements Traceability](Final%20Report/TRACEABILITY.md)
+
+[UI Screenshots](Final%20Report/screenshots/)
 
 ## 1. Features
 
